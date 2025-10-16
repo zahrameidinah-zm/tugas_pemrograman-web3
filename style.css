@@ -1,0 +1,75 @@
+/* CSS Reset dan Box Model */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* WAJIB */
+}
+
+/* Styling untuk body agar latar belakang lebih menarik */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f4f4f4;
+}
+
+/* ID Selector untuk kartu profil */
+#profile-card {
+  background-color: #ffffff;
+  width: 300px;
+  margin: 50px auto; /* tengah horizontal */
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Elemen gambar */
+#profile-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  object-fit: cover;
+}
+
+/* Nama */
+#profile-card h1 {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+/* Class Selector: role */
+.role {
+  color: #777;
+  margin-bottom: 20px;
+}
+
+/* Class Selector: tombol utama dan sekunder */
+.btn-primary,
+.btn-secondary {
+  display: inline-block;
+  padding: 10px 16px;
+  margin: 5px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+/* Warna tombol */
+.btn-primary {
+  background-color: #66183f;
+  color: #fff;
+}
+
+.btn-secondary {
+  background-color: #ffa8eb;
+  color: #fff;
+}
+
+/* Hover efek */
+.btn-primary:hover,
+.btn-secondary:hover {
+  opacity: 0.85;
+  transition: 0.3s;
+}
